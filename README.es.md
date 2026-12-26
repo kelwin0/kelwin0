@@ -1,6 +1,7 @@
 ![Kelwin Zambarda — Desarrollador backend Java](assets/kelwin-zambarda.webp)
 
 <p align="center">
+  <a href="https://kelwin0.github.io/?lang=es"><img src="assets/portfolio-es.svg" alt="Portafolio" height="31"></a>
   <a href="https://www.linkedin.com/in/kelwin-zambarda/"><img src="assets/linkedin.svg" alt="LinkedIn" height="31"></a>
   <a href="README.md"><img src="assets/pt.svg" height="31" alt="Ler em português"></a>
   <a href="README.en.md"><img src="assets/en.svg" height="31" alt="Read in English"></a>
